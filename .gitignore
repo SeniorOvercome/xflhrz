@@ -1,0 +1,22 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+scripts/
+# Ignore virtual environments
+.venv/
+# Ignore Python cache files
+__pycache__/
+*.py[cod]
+# Ignore Jupyter Notebook checkpoints
+notebooks/old/
+*.ipynb_checkpoints/
+*/__pycache__/
+test_trading_system.db
+src/data/trading_system.db
+src/data/trading_system.db-journal
+/data/
+mlruns/
+mlflow.db
+mlflow.db-*
+mlartifacts/
+cache_dir/
+hyperopt_cache/
+
